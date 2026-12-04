@@ -2,6 +2,15 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.48.0
+many many juicy updates here
+- added custom render layers tool (in the lighting/rendering section)
+  the tool is currently setup to build shadow passes and volume passes as needed..
+- match light position tool - any new volume or shadow lights created can be matched positionally to any light in the scene for ease
+- open / save as updates: filter - now you can filter by tasks in the open/save as menus to help focus on tasks you want to see
+- asset manager update: you can now specify in the asset manager how many duplictaes of an asset / cache you want to bring in without having to click the + a bunch of times
+ reducing the number will also remove from your scene (once update is clicked)
+
 v 3.42.0
 - copy shaders: allows user to copy shaders from a matching asste to another asset (eg.. from shade asset to rig asset)
 
