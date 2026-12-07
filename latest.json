@@ -1,5 +1,5 @@
 {
-  "version": "v3.48.0",
-  "folder": "pipeline_3.48.0",
-  "notes": "- Asset Manager: In Scene rows now have a count column (- / number / +). Matching copies (same asset or cache, task, version and Import As) share one row; change the number to add or remove copies, staged until Update.\n- Lowering the count drops the newest staged copies first, then marks the newest in-scene copies for removal. Over 20 copies asks before continuing.\n- Rows with 2+ copies get a twirl arrow showing each copy (Outliner group name or NEW) with its own remove button. Works for assets, caches and StandIns.\n- File Open / Save As: a Task filter bar over the left tree. Tick one or more tasks to show only those (Assets and Shots tabs each keep their own); the open scene's own rows always show. Remembered per user; the bar turns blue while filtering."
+  "version": "v3.50.2",
+  "folder": "pipeline_3.50.2",
+  "notes": "- Render Layers > Customize: the AOV picker shows Beauty and Utility AOVs in two columns side by side, with the Lighting AOV (RGBA) on its own below."
 }
