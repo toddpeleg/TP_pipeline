@@ -1,5 +1,5 @@
 {
-  "version": "v3.50.2",
-  "folder": "pipeline_3.50.2",
-  "notes": "- Render Layers > Customize: the AOV picker shows Beauty and Utility AOVs in two columns side by side, with the Lighting AOV (RGBA) on its own below."
+  "version": "v3.51.4",
+  "folder": "pipeline_3.51.4",
+  "notes": "- Asset Manager rebuilt to match Open / Save As: same tree, Task filter, search, and a sortable In Scene table with a details strip. Import As is a dropdown on each row.\n- A cache and the Shade it comes in with are shown connected, before you hit Update. Removing a cache removes its Shade too.\n- New: Update All to Latest, Outdated only, and right-click on several rows at once. Nothing changes until Update.\n- Old Import Caches and Add Asset code removed."
 }
