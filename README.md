@@ -2,6 +2,9 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.51.4
+- revamped UI for the asset manager
+
 v 3.50.2
 - update to render layers 
 merged into a single tool that offers many more option for render layers in addition to the basic ones, with the ability to customize AOVs needed
