@@ -1,5 +1,5 @@
 {
-  "version": "v3.52.0",
-  "folder": "pipeline_3.52.0",
-  "notes": "- New Render Settings window (Lighting / Rendering) replaces Apply Render Settings: resolution presets + Custom (width, height, pixel aspect), FPS, Merge AOVs (sets the output prefix to match), motion blur with shutter length and Before / Center / After.\n- Opens with the scene's current settings; Load Saved, Save (to this computer or this project), Apply and Cancel are separate.\n- Resolution and FPS no longer re-apply every time a scene opens."
+  "version": "v3.54.3",
+  "folder": "pipeline_3.54.3",
+  "notes": "- Shadow / Volume pages: clicking a light's name ticks it, same as clicking its box. Same in a group's Customize object list."
 }
