@@ -2,6 +2,9 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.52.0
+- revamped (and fixed) render settings menu.. includes more control now and the ability to save so reapplying doesnt break anything
+
 v 3.51.4
 - revamped UI for the asset manager
 
