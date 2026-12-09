@@ -1,5 +1,5 @@
 {
-  "version": "v3.51.4",
-  "folder": "pipeline_3.51.4",
-  "notes": "- Asset Manager rebuilt to match Open / Save As: same tree, Task filter, search, and a sortable In Scene table with a details strip. Import As is a dropdown on each row.\n- A cache and the Shade it comes in with are shown connected, before you hit Update. Removing a cache removes its Shade too.\n- New: Update All to Latest, Outdated only, and right-click on several rows at once. Nothing changes until Update.\n- Old Import Caches and Add Asset code removed."
+  "version": "v3.52.0",
+  "folder": "pipeline_3.52.0",
+  "notes": "- New Render Settings window (Lighting / Rendering) replaces Apply Render Settings: resolution presets + Custom (width, height, pixel aspect), FPS, Merge AOVs (sets the output prefix to match), motion blur with shutter length and Before / Center / After.\n- Opens with the scene's current settings; Load Saved, Save (to this computer or this project), Apply and Cancel are separate.\n- Resolution and FPS no longer re-apply every time a scene opens."
 }
