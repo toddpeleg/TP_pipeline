@@ -1,5 +1,5 @@
 {
-  "version": "v3.54.3",
-  "folder": "pipeline_3.54.3",
-  "notes": "- Shadow / Volume pages: clicking a light's name ticks it, same as clicking its box. Same in a group's Customize object list."
+  "version": "v3.54.5",
+  "folder": "pipeline_3.54.5",
+  "notes": "- Cryptomatte AOVs now get the _aov_cryptomatte shader attached (they were rendering empty). Existing scenes are repaired automatically the next time you Apply in Render Layers."
 }
