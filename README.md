@@ -2,6 +2,16 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.60.2
+- this is a big one
+ive completly revamped caching and publishing
+- both publish and cache now include a "scene check" which goes thru a checklist of things a scene needs to cache/publish respectively
+- added a Shot Tools category for organizing shot specific tools
+- Scene caching now shows a list of scene elements you can pick from to cache.. no need to pre select
+- Render Layers was redesigned to clear up confusion and make using it more straightforward
+- increment menu options were changed to version up and version up with comments
+- prolly things ive forgotten i did
+
 v 3.54.5
 - fixed the cryptomatte bug - if you hit apply to recreate the render layer .. it will fix it.  new render layer builds wont have the issue
 
