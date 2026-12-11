@@ -1,5 +1,5 @@
 {
-  "version": "v3.54.5",
-  "folder": "pipeline_3.54.5",
-  "notes": "- Cryptomatte AOVs now get the _aov_cryptomatte shader attached (they were rendering empty). Existing scenes are repaired automatically the next time you Apply in Render Layers."
+  "version": "v3.60.2",
+  "folder": "pipeline_3.60.2",
+  "notes": "- Export Cache never overwrites: if a cache already exists for this scene version, it versions the scene up and exports with the new version. Window is wider."
 }
