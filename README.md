@@ -2,6 +2,9 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.54.5
+- fixed the cryptomatte bug - if you hit apply to recreate the render layer .. it will fix it.  new render layer builds wont have the issue
+
 v 3.54.3
 - bug fixing things that weren't working as expected (render layers, match light position)
 
