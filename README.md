@@ -2,6 +2,11 @@ Installation & Documentation found here
 
 https://docs.google.com/document/d/10WqRuIbrM-SlY68Tq0pRLI35-FTzgNZyc_-Meeit5QY/edit?usp=drive_link
 
+v 3.62.1
+- updated project xfer to be better at finding textures in the scene for transfer
+- updated check scene function to flag for textures that arent sitting in their proper pipeline location (can still publish)
+- created new Repath Textures utility to simplify repathing textures to the pipeline location even when textrues are working (but from the wrong directory)
+
 v 3.60.2
 - this is a big one
 ive completly revamped caching and publishing
